@@ -1,0 +1,21 @@
+ID: EL -001
+Test Case Title: Verify that a user can successfully complete the registration field with valid information 
+Priority: High
+severity: high
+
+⸻
+
+Steps to reproduce:
+	1.	open the link 
+	2.	find registration field in the left side of screen
+	3.	click on it, scroll down and check if it lets u write information about name date of birth.
+
+
+Preconditions:
+	•	The user has access to the registration field
+	•	The system is functional.
+	•	The user has created profile
+
+
+
+Expected Result: System allowed me to registrate account
